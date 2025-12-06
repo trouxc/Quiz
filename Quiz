@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>اختبار الأجهزة</title>
+
+<style>
+body {
+  font-family: "Tajawal", sans-serif;
+  background: #000;
+  color: white;
+  padding: 20px;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px gold;
+}
+h1 {
+  text-align: center;
+  color: gold;
+  margin-bottom: 5px;
+}
+.subtitle {
+  text-align: center;
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+.question {
+  background: #1a1a1a;
+  padding: 20px;
+  border-left: 4px solid gold;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+.option {
+  padding: 10px;
+  margin: 6px 0;
+  background: #222;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.correct {
+  background: #056f00 !important;
+  color: #fff;
+}
+.wrong {
+  background: #8b0000 !important;
+  color: #fff;
+}
+.disabled {
+  pointer-events: none;
+  opacity: 0.7;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>اختبار الأجهزة</h1>
+<div class="subtitle">تم إنشاء بواسطة علي ميثم</div>
+
+<!-- جميع الأسئلة كاملة -->
+
+<div class="question" data-q="q1">
+  <p><b>1. can be used for intubation</b></p>
+  <div class="option" data-value="a">a. Berman and Williams airways</div>
+  <div class="option" data-value="b">b. Metallic airway</div>
+  <div class="option" data-value="c">c. COPA airway</div>
+  <div class="option" data-value="d">d. Nasopharyngeal</div>
+  <div class="option" data-value="e">e. no one of these</div>
+</div>
+
+<div class="question" data-q="q2">
+  <p><b>2. has Murphy eye</b></p>
+  <div class="option" data-value="a">a. Berman and Williams</div>
+  <div class="option" data-value="b">b. Metallic airway</div>
+  <div class="option" data-value="c">c. COPA airway</div>
+  <div class="option" data-value="d">d. Nasopharyngeal</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q3">
+  <p><b>3. tracheal tube has one Murphy eye whereas the uncuffed has two</b></p>
+  <div class="option" data-value="a">a. Oxford</div>
+  <div class="option" data-value="b">b. Armoured</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q4">
+  <p><b>4. airway with cuff for fixation</b></p>
+  <div class="option" data-value="a">a. Williams</div>
+  <div class="option" data-value="b">b. Metal airway</div>
+  <div class="option" data-value="c">c. COPA airway</div>
+  <div class="option" data-value="d">d. Nasopharyngeal</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q5">
+  <p><b>5. can be connected to breathing system</b></p>
+  <div class="option" data-value="a">a. Berman</div>
+  <div class="option" data-value="b">b. Metal airway</div>
+  <div class="option" data-value="c">c. COPA</div>
+  <div class="option" data-value="d">d. Nasopharyngeal</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q6">
+  <p><b>6. better tolerated by patient</b></p>
+  <div class="option" data-value="a">a. Berman</div>
+  <div class="option" data-value="b">b. Metal</div>
+  <div class="option" data-value="c">c. COPA</div>
+  <div class="option" data-value="d">d. Nasopharyngeal</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q7">
+  <p><b>7. has cylinder body with bevel</b></p>
+  <div class="option" data-value="a">a. Berman</div>
+  <div class="option" data-value="b">b. Metal</div>
+  <div class="option" data-value="c">c. COPA</div>
+  <div class="option" data-value="d">d. Nasopharyngeal</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<!-- SECTION 2 -->
+
+<div class="question" data-q="q8">
+  <p><b>8. tubes are made of plastic or silicone</b></p>
+  <div class="option" data-value="a">a. Oxford</div>
+  <div class="option" data-value="b">b. Armoured</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q9">
+  <p><b>9. tube is non-kinkable</b></p>
+  <div class="option" data-value="a">a. Oxford</div>
+  <div class="option" data-value="b">b. Armoured</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q10">
+  <p><b>10. introducer used to aid intubation</b></p>
+  <div class="option" data-value="a">a. Oxford</div>
+  <div class="option" data-value="b">b. Armoured</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q11">
+  <p><b>11. cuffs filled with saline</b></p>
+  <div class="option" data-value="a">a. Oxford</div>
+  <div class="option" data-value="b">b. Armoured</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q12">
+  <p><b>12. flexible stainless steel body</b></p>
+  <div class="option" data-value="a">a. Oxford</div>
+  <div class="option" data-value="b">b. Armoured</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q13">
+  <p><b>13. two cuffs + one lumen</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Double lumen</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q14">
+  <p><b>14. better surgical access to larynx</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Parker</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q15">
+  <p><b>15. adult cuff but small diameter</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Double lumen</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q16">
+  <p><b>16. less trauma to larynx</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Parker</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Polar & RAE</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q17">
+  <p><b>17. surgical field away from breathing system</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Parker</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q18">
+  <p><b>18. used inside tracheostomy</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Double lumen</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q19">
+  <p><b>19. used in thyroidectomy</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. EMG tube</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q20">
+  <p><b>20. two cuffs small + big</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Double lumen</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q21">
+  <p><b>21. used in one-lung anesthesia</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Double lumen</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<!-- Simple points -->
+
+<div class="question" data-q="q22">
+  <p><b>22. used to prevent obstruction</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q23">
+  <p><b>23. used for sealing</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q24">
+  <p><b>24. 15 mm diameter</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q25">
+  <p><b>25. used to see tube position</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<!-- NONE OF THESE -->
+
+<div class="question" data-q="q26">
+  <p><b>26. It has two cuffs</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. Parker</div>
+  <div class="option" data-value="c">c. EMG</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q27">
+  <p><b>27. It has two curves</b></p>
+  <div class="option" data-value="a">a. Microlaryngeal</div>
+  <div class="option" data-value="b">b. EMG</div>
+  <div class="option" data-value="c">c. Laser resistant</div>
+  <div class="option" data-value="d">d. Laryngectomy</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q28">
+  <p><b>28. determine tube size</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q29">
+  <p><b>29. marked in centimetres</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+<div class="question" data-q="q30">
+  <p><b>30. marked in millimeters</b></p>
+  <div class="option" data-value="a">a. Bevel</div>
+  <div class="option" data-value="b">b. Cuff</div>
+  <div class="option" data-value="c">c. Connector</div>
+  <div class="option" data-value="d">d. Radio-opaque</div>
+  <div class="option" data-value="e">e. none</div>
+</div>
+
+</div>
+
+<script>
+const correctAnswers = {
+q1:"a", q2:"b", q3:"d", q4:"c", q5:"c", q6:"d", q7:"d",
+q8:"b", q9:"b", q10:"b", q11:"c", q12:"c", q13:"c",
+q14:"a", q15:"a", q16:"b", q17:"d", q18:"d", q19:"b",
+q20:"b", q21:"b", q22:"a", q23:"b", q24:"c", q25:"d",
+q26:"e", q27:"e", q28:"e", q29:"e", q30:"e"
+};
+
+document.querySelectorAll(".option").forEach(opt=>{
+opt.addEventListener("click", function(){
+let q = this.closest(".question").getAttribute("data-q");
+let correct = correctAnswers[q];
+
+this.closest(".question").querySelectorAll(".option")
+.forEach(o=>o.classList.add("disabled"));
+
+if(this.getAttribute("data-value") === correct){
+this.classList.add("correct");
+}else{
+this.classList.add("wrong");
+this.closest(".question")
+.querySelector(`[data-value='${correct}']`)
+.classList.add("correct");
+}
+});
+});
+</script>
+
+</body>
+</html>
